@@ -1,0 +1,14 @@
+.DS_Store
+__MACOSX/
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+node_modules/
+__pycache__/
+.ipynb_checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
